@@ -1,0 +1,49 @@
+{
+  "name": "@helpcrunch/ng-inline-svg",
+  "version": "19.0.0",
+  "description": "Angular directive for inserting an SVG inline within an element.",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/helpcrunch/ng-inline-svg.git"
+  },
+  "homepage": "https://github.com/helpcrunch/ng-inline-svg",
+  "bugs": {
+    "url": "https://github.com/helpcrunch/ng-inline-svg/issues"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "author": "HelpCrunch",
+  "license": "MIT",
+  "keywords": [
+    "angular",
+    "ng",
+    "svg",
+    "inline",
+    "inject",
+    "element"
+  ],
+  "peerDependencies": {
+    "@angular/core": ">=19.0.0",
+    "@angular/common": ">=19.0.0",
+    "rxjs": "^7.0.0"
+  },
+  "type": "module",
+  "module": "fesm2022/helpcrunch-ng-inline-svg.mjs",
+  "typings": "index.d.ts",
+  "dependencies": {
+    "tslib": "^2.3.0"
+  },
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "default": "./fesm2022/helpcrunch-ng-inline-svg.mjs"
+    },
+    "./package.json": {
+      "default": "./package.json"
+    }
+  },
+  "sideEffects": false
+}

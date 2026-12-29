@@ -1,33 +1,18 @@
 {
   "compilerOptions": {
-    "noUnusedParameters": true,
-    "noUnusedLocals": true,
-    "emitDecoratorMetadata": true,
+    "target": "ES2022",
+    "module": "ES2022",
+    "moduleResolution": "bundler",
     "experimentalDecorators": true,
     "declaration": true,
-    "removeComments": true,
-    "stripInternal": true,
-    "outDir": "lib_commonjs/",
-    "rootDir": "src",
-    "module": "es2020",
-    "moduleResolution": "node",
-    "target": "ES2022",
-    "typeRoots": [
-      "node_modules/@types"
-    ],
-    "lib": [
-      "es2018",
-      "dom"
-    ],
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "types": [],
+    "lib": ["ES2022", "DOM"]
   },
-  "include": [
-    "src/**/*"
-  ],
-  "compileOnSave": false,
-  "buildOnSave": false,
   "angularCompilerOptions": {
-    "decoratorsAs": "static fields",
-    "skipTemplateCodegen": true,
-    "preserveWhitespaces": false
-  }
+    "compilationMode": "partial",
+    "strictTemplates": true
+  },
+  "include": ["src/**/*.ts"]
 }

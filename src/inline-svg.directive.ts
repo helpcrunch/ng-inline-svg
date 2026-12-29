@@ -25,6 +25,7 @@ import { SVGScriptEvalMode, InlineSVGConfig } from './inline-svg.config';
 import * as SvgUtil from './svg-util';
 
 @Directive({
+  standalone: false,
   selector: '[inlineSVG]',
   providers: [SVGCacheService]
 })

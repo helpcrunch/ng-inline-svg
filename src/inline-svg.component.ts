@@ -12,6 +12,7 @@ import { InlineSVGDirective } from './inline-svg.directive';
 import { InlineSVGService } from './inline-svg.service';
 
 @Component({
+  standalone: false,
   selector: 'inline-svg',
   template: '',
   changeDetection: ChangeDetectionStrategy.OnPush
